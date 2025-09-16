@@ -1,0 +1,11 @@
+langchain==0.3.27
+langgraph==0.6.7
+langgraph-checkpoint==2.1.1
+langchain-anthropic==0.3.20
+langchain-openai==0.3.33
+pydantic>=2.7,<3
+pytest>=8.2
+pytest-cov>=4.1
+mypy>=1.11
+ruff>=0.5.6
+
