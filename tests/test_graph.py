@@ -3,9 +3,9 @@ from unittest.mock import patch
 
 from pydantic import BaseModel
 
-from src.ai_agent.config import ProjectConfig
-from src.ai_agent.graph import build_graph
-from src.ai_agent.models import (
+from ai_agent.config import ProjectConfig
+from ai_agent.graph import build_graph
+from ai_agent.models import (
     AndroidDSLGraphInput,
     DSLChecklistOutput,
     DSLFiles,
@@ -147,7 +147,7 @@ def test_graph_structured_outputs() -> None:
             },
         },
     )
-    with patch("src.ai_agent.graph.get_chat_model", return_value=FakeChatModel()):
+    with patch("ai_agent.graph.get_chat_model", return_value=FakeChatModel()):
         graph = build_graph(project_config)
         input_state = AndroidDSLGraphInput(
             scenario="User logs in",

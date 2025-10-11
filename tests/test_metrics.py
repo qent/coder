@@ -2,10 +2,10 @@ from __future__ import annotations
 
 import pytest
 
-from src.ai_agent.callbacks import LLMLoggingHandler
-from src.ai_agent.config import ModelSpec, ProjectConfig, ProviderConfig
-from src.ai_agent.metrics import record_node_metrics
-from src.ai_agent.models import GraphMetrics, NodeMetrics
+from ai_agent.callbacks import LLMLoggingHandler
+from ai_agent.config import ModelSpec, ProjectConfig, ProviderConfig
+from ai_agent.metrics import record_node_metrics
+from ai_agent.models import GraphMetrics, NodeMetrics
 
 # Test constants to avoid magic numbers
 PROVIDER = "openai"

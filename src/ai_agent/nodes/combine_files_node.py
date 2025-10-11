@@ -1,12 +1,12 @@
 from __future__ import annotations
 
-from src.ai_agent.models import (
+from ai_agent.models import (
     DSLFiles,
     FileDescriptor,
     ImplementationFiles,
     ViewExtractionFiles,
 )
-from src.ai_agent.state import State
+from ai_agent.state import State
 
 
 def run_combine_files_node(state: State) -> State:

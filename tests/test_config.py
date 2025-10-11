@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-from src.ai_agent.config import load_config
+from ai_agent.config import load_config
 
 
 def test_env_resolution(tmp_path: Path) -> None:

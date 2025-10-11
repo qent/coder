@@ -5,15 +5,15 @@ from pathlib import Path
 from langchain_core.messages import AIMessage
 from langchain_core.prompts import ChatPromptTemplate
 
-from src.ai_agent.callbacks import LLMLoggingHandler
-from src.ai_agent.config import ProjectConfig
-from src.ai_agent.json_serialization import serialize_json_content
-from src.ai_agent.llm.factory import ChatModelParams
-from src.ai_agent.metrics import record_node_metrics
-from src.ai_agent.models import AndroidDSLGraphInput, DSLFiles, GraphMetrics
-from src.ai_agent.nodes.types import ChatModelFactory
-from src.ai_agent.state import State
-from src.ai_agent.structured import make_structured_chain
+from ai_agent.callbacks import LLMLoggingHandler
+from ai_agent.config import ProjectConfig
+from ai_agent.json_serialization import serialize_json_content
+from ai_agent.llm.factory import ChatModelParams
+from ai_agent.metrics import record_node_metrics
+from ai_agent.models import AndroidDSLGraphInput, DSLFiles, GraphMetrics
+from ai_agent.nodes.types import ChatModelFactory
+from ai_agent.state import State
+from ai_agent.structured import make_structured_chain
 
 
 def run_generate_node(

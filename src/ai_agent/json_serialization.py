@@ -3,7 +3,7 @@ from __future__ import annotations
 import json
 from typing import Any
 
-from src.ai_agent.config import ProjectConfig
+from ai_agent.config import ProjectConfig
 
 _COMPACT_SEPARATORS = (",", ":")
 

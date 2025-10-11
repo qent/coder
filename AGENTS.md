@@ -190,8 +190,8 @@ agent_state = agent.invoke(
 - If you build/execute the graph programmatically, pass `thread_id` explicitly:
 
 ```python
-from src.ai_agent.config import load_config
-from src.ai_agent.graph import compile_graph_with_checkpoints
+from ai_agent.config import load_config
+from ai_agent.graph import compile_graph_with_checkpoints
 
 cfg = load_config()
 graph = compile_graph_with_checkpoints(cfg)

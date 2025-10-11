@@ -4,7 +4,7 @@ from typing import Protocol
 
 from langchain_core.language_models.chat_models import BaseChatModel
 
-from src.ai_agent.llm.factory import ChatModelParams
+from ai_agent.llm.factory import ChatModelParams
 
 
 class ChatModelFactory(Protocol):

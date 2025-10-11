@@ -1,7 +1,7 @@
 import json
 
-from src.ai_agent.config import ProjectConfig
-from src.ai_agent.json_serialization import serialize_json_content
+from ai_agent.config import ProjectConfig
+from ai_agent.json_serialization import serialize_json_content
 
 
 def _create_project_config(is_enabled: bool) -> ProjectConfig:

@@ -7,7 +7,8 @@ from pathlib import Path
 if sys.version_info < (3, 11):  # noqa: UP036
     raise RuntimeError("Python 3.11+ required for this project")
 
-# Ensure repository root is on sys.path so that `import src.*` works
-ROOT = Path(__file__).resolve().parents[1]
-if str(ROOT) not in sys.path:
-    sys.path.insert(0, str(ROOT))
+# Ensure the `src` directory is on sys.path so that `import ai_agent.*` works without install
+REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
+SOURCE_DIRECTORY_PATH = REPOSITORY_ROOT / "src"
+if str(SOURCE_DIRECTORY_PATH) not in sys.path:
+    sys.path.insert(0, str(SOURCE_DIRECTORY_PATH))

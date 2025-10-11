@@ -1,6 +1,6 @@
 from langchain_core.language_models.chat_models import BaseChatModel
 
-from src.ai_agent.llm.factory import get_chat_model
+from ai_agent.llm.factory import get_chat_model
 
 
 def test_openai_selection() -> None:
