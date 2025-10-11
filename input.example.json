@@ -71,8 +71,8 @@
           "description": "Year of manufacture error message",
           "xpath": "//*[@resource-id='kz.kolesa:id/item_search_filter_input_from_to_error']"
         },
-        "data": null,
-        "type": "click",
+        "data": "verify visibility",
+        "type": "assert",
         "status": "executed"
       },
       "error": null
