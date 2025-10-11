@@ -26,7 +26,6 @@ def main() -> int:
     run_parser.add_argument(
         "--android-module-path",
         type=str,
-        default="/Users/dolf/Repos/kolesa-conf-2025/ui-test",
         help=(
             "Absolute path to the Android module root containing androidTest"
             " sources where files should be saved"
